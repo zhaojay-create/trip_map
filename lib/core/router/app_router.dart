@@ -27,12 +27,12 @@ final appRouter = GoRouter(
         GoRoute(
           path: '/home',
           pageBuilder: (context, state) =>
-              const NoTransitionPage(child: HomePage()),
+              const NoTransitionPage(child: ExplorePage()),
         ),
         GoRoute(
           path: '/explore',
           pageBuilder: (context, state) =>
-              const NoTransitionPage(child: ExplorePage()),
+              const NoTransitionPage(child: HomePage()),
         ),
         GoRoute(
           path: '/companion',
